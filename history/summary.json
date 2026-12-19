@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/app.deadlio.com.ico",
     "slug": "deadlio-app",
     "status": "up",
-    "uptime": "93.48%",
-    "uptimeDay": "48.72%",
-    "uptimeWeek": "66.99%",
-    "uptimeMonth": "88.04%",
-    "uptimeYear": "93.48%",
+    "uptime": "93.49%",
+    "uptimeDay": "54.28%",
+    "uptimeWeek": "67.04%",
+    "uptimeMonth": "88.05%",
+    "uptimeYear": "93.49%",
     "time": 1404,
     "timeDay": 440,
     "timeWeek": 416,
@@ -32,8 +32,7 @@
       "2026-12-14": 817,
       "2026-12-16": 578,
       "2026-12-17": 91,
-      "2026-12-18": 733,
-      "2026-12-19": 5
+      "2026-12-18": 733
     }
   },
   {
@@ -42,11 +41,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/deadlio.com.ico",
     "slug": "deadlio-website",
     "status": "up",
-    "uptime": "93.53%",
-    "uptimeDay": "49.39%",
-    "uptimeWeek": "67.18%",
+    "uptime": "93.54%",
+    "uptimeDay": "54.28%",
+    "uptimeWeek": "67.19%",
     "uptimeMonth": "88.12%",
-    "uptimeYear": "93.53%",
+    "uptimeYear": "93.54%",
     "time": 390,
     "timeDay": 372,
     "timeWeek": 312,
@@ -69,8 +68,7 @@
       "2026-12-14": 817,
       "2026-12-16": 578,
       "2026-12-17": 86,
-      "2026-12-18": 728,
-      "2026-12-19": 0
+      "2026-12-18": 728
     }
   }
 ]
